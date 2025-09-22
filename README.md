@@ -13,7 +13,7 @@
 
 1. Clone repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/ThunFan127/Call_API.git
 cd call_api
 ```
 
